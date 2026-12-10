@@ -51,7 +51,7 @@
 }
 
 /* Mobile layout */
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .nav-container {
     flex-direction: column;
     justify-content: center;
@@ -1259,10 +1259,6 @@ footer p a:focus-visible {
 }
 
 /* Knowledge Architecture Stories */
-.home-stories-link {
-  margin-top: var(--space-lg);
-}
-
 .editorial-prose {
   max-width: 68ch;
 }
