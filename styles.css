@@ -1259,8 +1259,8 @@ footer p a:focus-visible {
 }
 
 /* Knowledge Architecture Stories */
-.editorial-prose {
-  max-width: 68ch;
+.container.editorial {
+  max-width: 48rem;
 }
 
 .story-index {
@@ -1328,7 +1328,7 @@ footer p a:focus-visible {
 
 .story-metrics {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-md);
   margin-top: var(--space-lg);
   padding: var(--space-md) var(--space-lg);
@@ -1394,6 +1394,10 @@ footer p a:focus-visible {
 }
 
 @media (max-width: 600px) {
+  .story-metrics {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  }
+
   .story-evidence,
   .story-evidence tbody {
     display: block;
