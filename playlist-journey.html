@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playlist Journey - Fletcher Galeano</title>
+  <meta name="description" content="Architecting the knowledge behind musical discovery">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">Fletcher Galeano</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="my-practice.html">My Practice</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="writing.html">Writing</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container editorial">
+    <p class="story-back"><a href="knowledge-architecture-stories.html">Knowledge Architecture Stories</a></p>
+    <article>
+      <header class="story-header editorial-prose">
+        <p class="story-series">KNOWLEDGE ARCHITECTURE STORIES / 01</p>
+        <h1>Playlist Journey</h1>
+        <p class="story-subtitle">Architecting the knowledge behind musical discovery</p>
+        <p class="story-author">An independent project by Fletcher Galeano</p>
+      </header>
+      <section class="story-section">
+        <h2>The context</h2>
+        <p class="editorial-prose">I've spent more than 11 years curating music into collections organized around musical characteristics, emotional intentions, and relationships between songs. Across this time, the mass of it developed into an extensive personal taxonomy that made intuitive sense to me, but it wasn't necessarily accessible to anyone else.</p>
+        <p class="editorial-prose">Playlist Journey is an exploration of how that accumulated curatorial knowledge can support meaningful musical discovery. To build it I had to extract, articulate, structure and validate knowledge that had previously existed largely in my own musical intuition, and make it accessible to both humans and machines, in order to make it into what I envisioned the experience should be (which wasn't being captured by any third party system that I had used).</p>
+        <p class="story-metrics">
+          <span class="story-metric"><strong>164</strong> canonical playlists</span><span class="editorial-visually-hidden"> · </span>
+          <span class="story-metric"><strong>21</strong> playlist groups</span><span class="editorial-visually-hidden"> · </span>
+          <span class="story-metric"><strong>107</strong> approved vocabulary terms</span>
+        </p>
+      </section>
+      <section class="story-section">
+        <h2>The knowledge architecture story</h2>
+        <p class="editorial-prose">One of the user journeys in this system allows a user to combine familiar musical qualities and discover collections that correspond to their listening intentions.</p>
+        <p class="editorial-prose">I initially approached this as a semantic retrieval challenge. Working with AI collaborators, I explored embeddings, editorial associations, and alternative ranking mechanisms.</p>
+        <p class="editorial-prose">As I tried each approach, it exposed different limitations, but a recurring problem became apparent: the retrieval system was being asked to distinguish between musical characteristics and relationships that weren't sufficiently represented in its underlying knowledge.</p>
+        <p class="editorial-prose">A collection might contain a particular musical quality without that quality being central to its identity. In other instances, multiple qualities might independently characterize a collection but manifest in entirely different songs. I also realized that the confidence in an association didn't necessarily indicate its relative prominence.</p>
+        <p class="editorial-prose">These distinctions mattered to the discovery experience, but they couldn't reliably be recovered from the existing knowledge alone.</p>
+        <p class="editorial-prose">First, I introduced AI-assisted and human verified artist-informed enrichment, as well as contextual query representation. This proved to be insufficient, and I realized that the precision I was looking for had to exist in the knowledge, so I had to buckle down and do even more passes where I had to manually observe and describe the way I experienced each playlist, and extract even more pattern recognition from track lists.</p>
+        <p class="editorial-prose">Rather than continue refining the retrieval mechanism, I redirected the investigation toward the knowledge layer itself.</p>
+        <p class="editorial-prose">Through two semantic vulnerability audits, I identified collections that were most likely to benefit from contextual enrichment. Collaborative, track-level interpretation allowed me to recover additional musical knowledge, validate machine-generated interpretations against curatorial judgment and establish a supplementary knowledge layer.</p>
+        <p class="story-metrics">
+          <span class="story-metric"><strong>90</strong> playlists reviewed</span><span class="editorial-visually-hidden"> · </span>
+          <span class="story-metric"><strong>3,062</strong> net-new validated associations</span><span class="editorial-visually-hidden"> · </span>
+          <span class="story-metric"><strong>83</strong> production baseline benchmark queries</span>
+          <em class="story-metrics-note">Figures reflect the development state as of December 10, 2026. Knowledge enrichment is ongoing.</em>
+        </p>
+      </section>
+      <section class="story-section">
+        <h2 id="professional-evidence">The professional evidence</h2>
+        <table class="story-evidence" aria-labelledby="professional-evidence" role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">Project development</th>
+              <th scope="col" role="columnheader">Knowledge architecture competency</th>
+            </tr>
+          </thead>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <th scope="row" role="rowheader">Recovering historical curatorial intentions and articulating intuitive musical distinctions</th>
+              <td role="cell"><strong>Tacit knowledge elicitation</strong> — extracting and formalizing knowledge held by a domain expert.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Reconciling the exhibition catalogue into 164 canonical playlists across 21 groups</th>
+              <td role="cell"><strong>Information governance</strong> — establishing an authoritative inventory and coherent classification structure.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Developing an approved vocabulary of 107 accessible musical terms</th>
+              <td role="cell"><strong>Taxonomy design and semantic normalization</strong> — translating specialized knowledge into a vocabulary that supports broader discovery.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Combining semantic affinities with editorial associations</th>
+              <td role="cell"><strong>Hybrid retrieval architecture</strong> — combining machine-derived representations with explicit domain knowledge.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Evaluating competing retrieval approaches and investigating unsuccessful queries</th>
+              <td role="cell"><strong>Knowledge systems diagnostics</strong> — distinguishing retrieval limitations from deficiencies in the underlying knowledge.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Conducting two semantic vulnerability audits to prioritize enrichment</th>
+              <td role="cell"><strong>Risk-based knowledge quality management</strong> — directing improvement efforts toward consequential knowledge deficiencies.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Establishing a supplementary layer containing curator-validated musical evidence</th>
+              <td role="cell"><strong>Knowledge quality governance</strong> — controlling which machine-assisted interpretations become accepted knowledge.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Distinguishing contextual compatibility, confidence, prominence and musical manifestation</th>
+              <td role="cell"><strong>Knowledge representation architecture</strong> — identifying semantic distinctions necessary to represent complex domain knowledge accurately.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="story-section">
+        <h2>The transferable principle</h2>
+        <p class="editorial-prose">The most consequential discovery in this project concerns a challenge that extends well beyond musical discovery: the relationship between the quality of a knowledge system and the capabilities of the mechanisms retrieving from it.</p>
+        <p class="editorial-prose">When a system consistently fails to recover relevant information, improving its retrieval architecture is one possible intervention. But determining whether the necessary knowledge exists, is represented adequately and whether its relationships are intelligible to the retrieving system is an equally important architectural responsibility.</p>
+        <p class="editorial-prose">Playlist Journey gave me an opportunity to exercise that discipline in a domain I care about, independently of any professional obligation to do so.</p>
+      </section>
+      <hr class="story-divider">
+      <p class="story-project"><a href="https://thestuffihave.online/0-things-i-do-for-fun/spotify/spotify.html"><em>Explore Playlist Journey →</em></a></p>
+      <p class="story-back"><a href="knowledge-architecture-stories.html">Back to Knowledge Architecture Stories</a></p>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Fletcher Galeano. Built with <a href="https://github.com/fdanilogamu/fletcherlite">Git</a> and Grit.</p>
+  </footer>
+</body>
+</html>
