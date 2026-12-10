@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#4db8d4">
+  <style>@media (prefers-color-scheme: light) { svg { fill: #004d66; } }</style>
+  <rect x="10.5" y="10.5" width="19" height="9"/>
+  <rect x="30.5" y="10.5" width="19" height="9"/>
+  <rect x="50.5" y="10.5" width="19" height="9"/>
+  <rect x="20.5" y="40.5" width="19" height="9"/>
+  <rect x="40.5" y="40.5" width="19" height="9"/>
+  <rect x="50.5" y="30.5" width="19" height="9"/>
+  <rect x="70.5" y="30.5" width="19" height="9"/>
+  <rect x="60.5" y="60.5" width="19" height="9"/>
+  <rect x="50.5" y="80.5" width="19" height="9"/>
+  <rect x="70.5" y="80.5" width="19" height="9"/>
+  <rect x="10.5" y="20.5" width="9" height="19"/>
+  <rect x="10.5" y="40.5" width="9" height="19"/>
+  <rect x="10.5" y="60.5" width="9" height="19"/>
+  <rect x="40.5" y="50.5" width="9" height="19"/>
+  <rect x="40.5" y="70.5" width="9" height="19"/>
+  <rect x="80.5" y="60.5" width="9" height="19"/>
+</svg>

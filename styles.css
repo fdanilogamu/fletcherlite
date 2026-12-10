@@ -116,17 +116,35 @@ nav {
 }
 
 .nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
   font-size: var(--text-lg);
   font-weight: 600;
   color: var(--primary);
   text-decoration: none;
   letter-spacing: -0.5px;
+  white-space: nowrap;
+}
+
+.nav-brand img {
+  flex: none;
 }
 
 .nav-links {
   display: flex;
   gap: var(--space-xl);
   list-style: none;
+}
+
+@media (min-width: 901px) {
+  .nav-container {
+    gap: var(--space-md);
+  }
+
+  .nav-links {
+    gap: var(--space-lg);
+  }
 }
 
 .nav-links a {
