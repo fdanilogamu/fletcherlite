@@ -39,9 +39,9 @@
         <p class="editorial-prose">I've spent more than 11 years curating music into collections organized around musical characteristics, emotional intentions, and relationships between songs. Across this time, the mass of it developed into an extensive personal taxonomy that made intuitive sense to me, but it wasn't necessarily accessible to anyone else.</p>
         <p class="editorial-prose">Playlist Journey is an exploration of how that accumulated curatorial knowledge can support meaningful musical discovery. To build it I had to extract, articulate, structure and validate knowledge that had previously existed largely in my own musical intuition, and make it accessible to both humans and machines, in order to make it into what I envisioned the experience should be (which wasn't being captured by any third party system that I had used).</p>
         <p class="story-metrics">
-          <span class="story-metric"><strong>164</strong> canonical playlists</span><span class="editorial-visually-hidden"> · </span>
+          <span class="story-metric"><strong>162</strong> eligible canonical playlists</span><span class="editorial-visually-hidden"> · </span>
           <span class="story-metric"><strong>21</strong> playlist groups</span><span class="editorial-visually-hidden"> · </span>
-          <span class="story-metric"><strong>107</strong> approved vocabulary terms</span>
+          <span class="story-metric"><strong>107</strong> approved musical vocabulary terms</span>
         </p>
       </section>
       <section class="story-section">
@@ -54,11 +54,25 @@
         <p class="editorial-prose">First, I introduced AI-assisted and human verified artist-informed enrichment, as well as contextual query representation. This proved to be insufficient, and I realized that the precision I was looking for had to exist in the knowledge, so I had to buckle down and do even more passes where I had to manually observe and describe the way I experienced each playlist, and extract even more pattern recognition from track lists.</p>
         <p class="editorial-prose">Rather than continue refining the retrieval mechanism, I redirected the investigation toward the knowledge layer itself.</p>
         <p class="editorial-prose">Through two semantic vulnerability audits, I identified collections that were most likely to benefit from contextual enrichment. Collaborative, track-level interpretation allowed me to recover additional musical knowledge, validate machine-generated interpretations against curatorial judgment and establish a supplementary knowledge layer.</p>
+        <h3>Knowledge quality and representation</h3>
+        <p class="editorial-prose">I introduced an approximate one-third representation threshold for my AI Collaborator when proposing new associations based on track list granularity, which considerably improved the quality of later reviews. Before, I kept having to remove its suggestions which which revealed that it noticed characteristics of select tracks in playlists and chose words as though they related to the playlist as a whole, which wasn't the case. This reduced that kind of mistake in more than 75% of the cases from that point on.</p>
+        <p class="editorial-prose">I also encountered instances where I considered an association proposal technically inaccurate but useful for discovery. For example, a listener might look for Latin trap under reggaetón, even though I distinguish between the two. I wanted the retrieval system to accommodate this without compromising the accuracy of the descriptive knowledge.</p>
+        <p class="editorial-prose">As the supplementary knowledge layer grew, I also had to consider how rejected interpretations and historical evidence were being stored and consumed by RAG. I separated these records from the positive retrieval inputs so that documenting why an association had been rejected wouldn't inadvertently reinforce it through semantic similarity.</p>
+        <h3>Operationalizing the accumulated knowledge</h3>
+        <p class="editorial-prose">I decided to establish an operational checkpoint before completing the enrichment of the entire catalogue. By this point, I had contextually reviewed 118 collections, 86 of which had been reviewed against the entire expanded vocabulary. I preserved the remaining review assignments and outstanding vocabulary calibration work so that I could resume them later.</p>
+        <p class="editorial-prose">I incorporated the accumulated knowledge into the existing retrieval architecture and activated the expanded vocabulary. Subsequent testing produced several instances of successful discovery that the earlier implementation hadn't been able to achieve consistently.</p>
+        <p class="editorial-prose">It also exposed further questions about the relationship between machine-derived affinity values, and human-validated evidence. I experimented with increasing the relative influence of validated associations and reducing the influence of speculative semantic affinities. Neither intervention consistently improved the results, and one of them actually reduced the representation of collections that I hadn't reviewed yet, so I saw that touching the algorithm wasn't the move yet. I retained the existing mechanism and preserved the experimental configurations (I of course saved the results for further investigation).</p>
+        <p class="editorial-prose">I also changed the way the system explains its recommendations to users, distinguishing between curator-validated matches, potential matches identified through semantic similarity, and the associations I had approved specifically for discovery purposes.</p>
+        <h3>Reusing the accumulated knowledge</h3>
+        <p class="editorial-prose">Another user journey that I developed was The Glossary, which introduces users to twelve concepts from my personal musical vocabulary and allows them to explore the collections associated with each concept.</p>
+        <p class="editorial-prose">By the time I approached this, much of the knowledge required to develop these definitions had already been elicited through the Word Web enrichment process. My AI collaborator was able to propose definitions based on our previous work, which I refined and approved. I subsequently reconciled the definitions against the catalogue and established explicit relationships between the concepts and their associated playlists.</p>
+        <p class="editorial-prose">The Glossary currently represents 42 unique playlists through 45 conceptual relationships. Some collections belong to multiple conceptual families.</p>
+        <p class="editorial-prose">I've also been using the accumulated contextual knowledge to develop individual playlist illustrations. The visual concepts are informed by the canonical descriptions, musical characteristics and contextual relationships established during the enrichment process. This has allowed me to reuse the same knowledge in a creative workflow with a considerably different purpose from semantic retrieval.</p>
         <p class="story-metrics">
-          <span class="story-metric"><strong>90</strong> playlists reviewed</span><span class="editorial-visually-hidden"> · </span>
-          <span class="story-metric"><strong>3,062</strong> net-new validated associations</span><span class="editorial-visually-hidden"> · </span>
-          <span class="story-metric"><strong>83</strong> production baseline benchmark queries</span>
-          <em class="story-metrics-note">Figures reflect the development state as of December 10, 2026. Knowledge enrichment is ongoing.</em>
+          <span class="story-metric"><strong>118</strong> playlists contextually reviewed</span><span class="editorial-visually-hidden"> · </span>
+          <span class="story-metric"><strong>3,739</strong> net-new validated associations</span><span class="editorial-visually-hidden"> · </span>
+          <span class="story-metric"><strong>84</strong> production baseline benchmark queries</span>
+          <em class="story-metrics-note">Figures reflect the development state as of December 12, 2026. Knowledge enrichment has been intentionally checkpointed.</em>
         </p>
       </section>
       <section class="story-section">
@@ -76,7 +90,7 @@
               <td role="cell"><strong>Tacit knowledge elicitation</strong> — extracting and formalizing knowledge held by a domain expert.</td>
             </tr>
             <tr role="row">
-              <th scope="row" role="rowheader">Reconciling the exhibition catalogue into 164 canonical playlists across 21 groups</th>
+              <th scope="row" role="rowheader">Reconciling the exhibition catalogue into 162 eligible canonical playlists across 21 groups</th>
               <td role="cell"><strong>Information governance</strong> — establishing an authoritative inventory and coherent classification structure.</td>
             </tr>
             <tr role="row">
@@ -84,7 +98,7 @@
               <td role="cell"><strong>Taxonomy design and semantic normalization</strong> — translating specialized knowledge into a vocabulary that supports broader discovery.</td>
             </tr>
             <tr role="row">
-              <th scope="row" role="rowheader">Combining semantic affinities with editorial associations</th>
+              <th scope="row" role="rowheader">Combining semantic affinities, editorial associations and curator-validated contextual evidence within an operational retrieval system</th>
               <td role="cell"><strong>Hybrid retrieval architecture</strong> — combining machine-derived representations with explicit domain knowledge.</td>
             </tr>
             <tr role="row">
@@ -103,6 +117,34 @@
               <th scope="row" role="rowheader">Distinguishing contextual compatibility, confidence, prominence and musical manifestation</th>
               <td role="cell"><strong>Knowledge representation architecture</strong> — identifying semantic distinctions necessary to represent complex domain knowledge accurately.</td>
             </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Introducing a representation threshold for validating musical associations</th>
+              <td role="cell"><strong>Knowledge quality standards</strong> — establishing criteria for determining whether observed evidence is sufficiently representative to support a knowledge claim.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Separating descriptive associations, qualified discovery connections and rejected interpretations</th>
+              <td role="cell"><strong>Evidence governance</strong> — distinguishing the purposes and authority of different types of knowledge and controlling their use by retrieving systems.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Activating partially enriched knowledge while preserving outstanding review and calibration assignments</th>
+              <td role="cell"><strong>Incremental knowledge lifecycle management</strong> — enabling operational use of accumulated knowledge while preserving continuity of its development.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Evaluating alternative treatments of evidence authority against benchmark queries and natural-use observations</th>
+              <td role="cell"><strong>Retrieval evaluation and evidence calibration</strong> — assessing how the treatment of different knowledge sources influences retrieval outcomes.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Distinguishing validated and inferred associations in recommendation explanations</th>
+              <td role="cell"><strong>Knowledge provenance and explainability</strong> — communicating the origin and authority of the evidence supporting a retrieval result.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Developing The Glossary from previously elicited contextual knowledge</th>
+              <td role="cell"><strong>Knowledge reuse</strong> — organizing accumulated domain knowledge so that it can support additional applications.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">Establishing explicit many-to-many relationships between glossary concepts and canonical collections</th>
+              <td role="cell"><strong>Relational knowledge architecture</strong> — representing conceptual relationships independently of individual presentation and navigation mechanisms.</td>
+            </tr>
           </tbody>
         </table>
       </section>
@@ -110,6 +152,7 @@
         <h2>The transferable principle</h2>
         <p class="editorial-prose">The most consequential discovery in this project concerns a challenge that extends well beyond musical discovery: the relationship between the quality of a knowledge system and the capabilities of the mechanisms retrieving from it.</p>
         <p class="editorial-prose">When a system consistently fails to recover relevant information, improving its retrieval architecture is one possible intervention. But determining whether the necessary knowledge exists, is represented adequately and whether its relationships are intelligible to the retrieving system is an equally important architectural responsibility.</p>
+        <p class="editorial-prose">The development of The Glossary also demonstrated the value of preserving knowledge independently of the mechanism for which it was originally elicited. Much of the knowledge I had recovered to improve semantic retrieval was subsequently useful for defining concepts, establishing navigational relationships and informing visual interpretations of the same collections. The work of improving the underlying knowledge created opportunities to develop additional experiences that I hadn't needed to account for when I initially began the enrichment process.</p>
         <p class="editorial-prose">Playlist Journey gave me an opportunity to exercise that discipline in a domain I care about, independently of any professional obligation to do so.</p>
       </section>
       <hr class="story-divider">

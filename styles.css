@@ -1340,6 +1340,12 @@ footer p a:focus-visible {
   margin-bottom: var(--space-md);
 }
 
+.story-section > h3 {
+  margin: var(--space-lg) 0 var(--space-sm);
+  font-size: var(--text-lg);
+  color: var(--primary);
+}
+
 .story-section .editorial-prose + .editorial-prose {
   margin-top: var(--space-md);
 }
